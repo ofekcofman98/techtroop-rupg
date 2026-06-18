@@ -8,8 +8,8 @@
 </head>
 <body>
     <div class="profile-container">
-        <div class="profile-img">
-            <img id="profile-pic" src="" alt="Profile Image">
+        <div class="img-container">
+            <img id="profile-img" src="" alt="Profile Image">
         </div>
         <div class="profile-text">
             <h1 id="profile-name" class="name">User Name</h1>
@@ -24,7 +24,7 @@
         </div>
         <div class="pokemon-container">
             <h3>Favorite Pokemon:</h3>
-            <div>
+            <div class="img-container">
                 <img id="pokemon-img" src="" alt="Pokemon">
             </div>
             <p id="pokemon-name">pokemon name</p>
@@ -43,6 +43,10 @@
     <div class="generate-user-container">
         <button id="generate-button" class="generate-user-button">Generate User</button>
     </div>
+    
+    <script src="./APIManager.js"></script>
+    <script src="./Renderer.js"></script>
+
     <script src="./main.js"></script>
 </body>
 </html>
