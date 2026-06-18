@@ -16,7 +16,7 @@ class Renderer {
 
     _renderFriends(friends) {
         const friendsList = document.getElementById('friends-list');
-        
+
         friends.forEach(friend => {
             const li = document.createElement('li');
             li.textContent = friend;
@@ -26,10 +26,6 @@ class Renderer {
 
     _renderQuote(quote) {
         document.getElementById('quote-text').textContent = `"${quote}"`;
-    }
-
-    _renderAboutMe(aboutMeText) {
-        document.getElementById('about-me-text').textContent = aboutMeText;
     }
 
     _renderPokemon(pokemon) {
