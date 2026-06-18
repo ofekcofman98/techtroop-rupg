@@ -9,34 +9,39 @@
 <body>
     <div class="profile-container">
         <div class="profile-img">
-            <img src="" alt="">
+            <img id="profile-pic" src="" alt="Profile Image">
         </div>
         <div class="profile-text">
-            <h1 class="name">Ofek Cofman</h1>
-            <h2 class="location">TLV</h2>
+            <h1 id="profile-name" class="name">User Name</h1>
+            <h2 id="profile-location" class="location">Location</h2>
         </div>
     </div>
 
     <div class="content-container"> 
         <div class="quote-container">
             <h3>Favorite Quote:</h3>
-            <p>HI</p>
+            <p id="quote-text"></p>
         </div>
         <div class="pokemon-container">
             <h3>Favorite Pokemon:</h3>
             <div>
-                <img src="" alt="">
+                <img id="pokemon-img" src="" alt="Pokemon">
             </div>
-            <p>pokemon name</p>
+            <p id="pokemon-name">pokemon name</p>
+        </div>
+        <div class="about-me-container">
+            <h3>About me:</h3>
+            <p id="about-me-text"></p>
         </div>
     </div>
 
     <div class="friends-container">
-        <ul class="friends-list">Friends</ul>
+        <h3>Friends:</h3>
+        <ul id="friends-list" class="friends-list"></ul>
     </div>
 
     <div class="generate-user-container">
-        <button class="generate-user-button">Generate User</button>
+        <button id="generate-button" class="generate-user-button">Generate User</button>
     </div>
     <script src="./main.js"></script>
 </body>
