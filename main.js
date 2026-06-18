@@ -9,3 +9,4 @@ async function fetchAndRender() {
 }
 
 generateButton.addEventListener('click', fetchAndRender);
+fetchAndRender();

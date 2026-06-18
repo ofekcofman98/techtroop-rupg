@@ -1,0 +1,109 @@
+:root {
+    --bg-main: #f0f2f5;
+    --color-primary: #489bab;
+    --color-success: #00a854;
+    --color-success-hover: #008f47;
+    --card-bg: #ffffff;
+    --radius-default: 8px;
+    --gap-default: 20px;
+    --shadow-default: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-main);
+    margin: 0;
+    padding: var(--gap-default);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-default);
+}
+
+.profile-container {
+    background-color: var(--color-primary);
+    color: white;
+    width: 100%;
+    max-width: 1000px;
+    padding: var(--gap-default);
+    display: flex;
+    align-items: center;
+    border-radius: var(--radius-default);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.img-container img#profile-img {
+    width: 100px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.main-wrapper { 
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    gap: var(--gap-default);
+    margin-top: 20px;
+    align-items: flex-start;
+}
+
+.content-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-default);
+    width: 100%;
+    max-width: 700px;
+}
+
+.quote-container, .pokemon-container, .about-me-container {
+    background: var(--card-bg);
+    padding: var(--gap-default);
+    border-radius: var(--radius-default);
+    box-shadow: var(--shadow-default);
+}
+
+.friends-container {
+    flex: 1;
+    background: var(--color-primary);
+    color: white;
+    padding: var(--gap-default);
+    border-radius: var(--radius-default);
+}
+
+.friends-list {
+    list-style: none;
+    padding: 0;
+}
+
+.friends-list li {
+    padding: 10px 0;
+}
+
+.generate-user-button {
+    background-color: var(--color-success);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.generate-user-button:hover {
+    background-color: var(--color-success-hover);
+}
+
+
+@media (max-width: 768px) {
+    .main-wrapper {
+        flex-direction: column;
+    }
+    .friends-container {
+        width: 100%;
+        max-width: none;
+    }
+}

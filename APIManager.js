@@ -25,7 +25,12 @@ class APIManager {
 
     async fetchData() {
         try {
-            const [usersResponse, kanyeResponse, pokemonResponse, baconResponse] = await Promise.all(
+            const [
+                usersResponse, 
+                kanyeResponse, 
+                pokemonResponse, 
+                baconResponse
+            ] = await Promise.all(
                 this.getApisConfig().map(api => this.fetchGeneric(api.url))
             );
 
